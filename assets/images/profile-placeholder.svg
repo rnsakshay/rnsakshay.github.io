@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Akshay Srivastav monogram placeholder">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#10b981"/>
@@ -10,11 +10,11 @@
     </linearGradient>
   </defs>
   <rect width="400" height="400" fill="url(#bgGrad)"/>
-  <circle cx="200" cy="200" r="130" fill="none" stroke="url(#accentGrad)" stroke-width="3" opacity="0.35"/>
+  <circle cx="200" cy="200" r="132" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" opacity="0.35"/>
   <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
-        font-family="Inter, Arial, sans-serif" font-size="112" font-weight="800"
+        font-family="Inter, Arial, sans-serif" font-size="114" font-weight="800"
         fill="url(#accentGrad)" letter-spacing="-4">AS</text>
   <text x="50%" y="76%" text-anchor="middle"
-        font-family="JetBrains Mono, monospace" font-size="16"
+        font-family="JetBrains Mono, monospace" font-size="15"
         fill="#94a3b8">REPLACE WITH PHOTO</text>
 </svg>
